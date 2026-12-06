@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="E-Wallet/E-Wallet.vcxproj" Id="90267c7d-84a7-4f3c-83cf-d91df9b1bd91" />
+</Solution>
